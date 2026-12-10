@@ -12,7 +12,7 @@
 			"enabled": true
 		},
 		"whatsappOpen": {
-			"enabled": false
+			"enabled": true
 		},
 		"receiptPrint": {
 			"enabled": true
