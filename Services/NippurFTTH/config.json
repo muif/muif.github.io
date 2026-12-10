@@ -1,30 +1,51 @@
 {
-  "remoteVersion": "1.1.0.1",
-  "forceUpdate": true,
-  "updateUrl": "https://github.com/muif/muif.github.io/raw/refs/heads/main/Services/NippurFTTH/NippurFTTH.user.js",
-  "globalEnabled": true,
-  "disabledModules": [],
-  "modulesConfig": {
-    "copyOrder": {
-      "enabled": true
-    },
-    "customerVerify": {
-      "enabled": true
-    },
-    "copyStatusLogs": {
-      "enabled": false
-    },
-    "pickupAlert": {
-      "enabled": true
-    },
-    "customerAllOrdersModal": {
-      "enabled": true
-    },
-    "userManagementModal": {
-      "enabled": true
-    },
-    "singleOrderCustomerModal": {
-      "enabled": true
-    }
-  }
+	"remoteVersion": "1.1.0.1",
+	"forceUpdate": false,
+	"updateUrl": "https://github.com/muif/muif.github.io/raw/refs/heads/main/Services/NippurFTTH/NippurFTTH.user.js",
+	"globalEnabled": true,
+	"disabledModules": [],
+	"modulesConfig": {
+		"deliveryCopy": {
+			"enabled": true
+		},
+		"maintenanceCopy": {
+			"enabled": true
+		},
+		"whatsappOpen": {
+			"enabled": false
+		},
+		"receiptPrint": {
+			"enabled": true
+		},
+		"customerNotesSync": {
+			"enabled": true
+		},
+		"subscriptionsExporter": {
+			"enabled": true
+		},
+		"offersAlertsMonitor": {
+			"enabled": true
+		},
+		"dashboardSlideshow": {
+			"enabled": true
+		},
+		"ticketsMonitor": {
+			"enabled": true
+		},
+		"customersDirectoryModal": {
+			"enabled": true
+		},
+		"nippurTeamPulse": {
+			"enabled": true
+		},
+		"ftthDirectConnectionReview": {
+			"enabled": true
+		},
+		"nippur_whatsapp_bot": {
+			"enabled": true
+		},
+		"nippur_wa_scheduler": {
+			"enabled": true
+		}
+	}
 }
