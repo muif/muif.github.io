@@ -1,6 +1,6 @@
 {
   "remoteVersion": "1.1.0.1",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "updateUrl": "https://github.com/muif/muif.github.io/raw/refs/heads/main/Services/NippurFTTH/NippurFTTH.user.js",
   "globalEnabled": true,
   "disabledModules": [],
