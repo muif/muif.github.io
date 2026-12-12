@@ -42,7 +42,7 @@
 			"enabled": true
 		},
 		"nippur_whatsapp_bot": {
-			"enabled": false
+			"enabled": true
 		},
 		"nippur_wa_scheduler": {
 			"enabled": true
