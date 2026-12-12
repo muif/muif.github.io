@@ -6,7 +6,7 @@
 	"disabledModules": [],
 	"modulesConfig": {
 		"deliveryCopy": {
-			"enabled": true
+			"enabled": false
 		},
 		"maintenanceCopy": {
 			"enabled": true
