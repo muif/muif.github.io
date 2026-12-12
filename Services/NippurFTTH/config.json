@@ -6,7 +6,7 @@
 	"disabledModules": [],
 	"modulesConfig": {
 		"deliveryCopy": {
-			"enabled": false
+			"enabled": true
 		},
 		"maintenanceCopy": {
 			"enabled": true
@@ -42,7 +42,7 @@
 			"enabled": true
 		},
 		"nippur_whatsapp_bot": {
-			"enabled": true
+			"enabled": false
 		},
 		"nippur_wa_scheduler": {
 			"enabled": true
