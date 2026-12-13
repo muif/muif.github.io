@@ -43,9 +43,6 @@
 		},
 		"nippur_whatsapp_bot": {
 			"enabled": true
-		},
-		"nippur_wa_scheduler": {
-			"enabled": true
 		}
 	}
 }
